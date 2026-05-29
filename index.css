@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    width: 600px;
+    background-color: darkslategray;
+    margin-inline: auto;
+    padding: 40px;
+    margin-top: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+main > h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.blogs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blog {
+    color: white;
+    text-decoration: none;
+    background-color: darksalmon;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.truncate-multiline {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1; /* number of lines */
+  overflow: hidden;
+}
